@@ -1,0 +1,28 @@
+# Python environment — never upload this (500MB+)
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets — NEVER upload
+.env
+
+# ML model files — large binaries
+*.pkl
+mlflow.db
+mlruns/
+
+# Database
+*.db
+*.sqlite
+
+# W&B logs
+wandb/
+
+# Node modules — frontend dependencies
+frontend/node_modules/
+frontend/dist/
+
+# OS files
+.DS_Store
+Thumbs.db
